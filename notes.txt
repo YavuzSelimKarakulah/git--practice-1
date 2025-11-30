@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 yavuz selim karakülah
+=======
+mustafa uysal
+>>>>>>> feature-1
